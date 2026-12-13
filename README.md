@@ -23,7 +23,7 @@ The course provides a hands-on introduction to machine learning, covering the co
 | 06 | [Decision Trees and Ensemble Learning](https://github.com/DataTalksClub/machine-learning-zoomcamp/tree/main/06-trees) | [Homework 6](https://github.com/AhmadrezaChegeni/machine-learning-zoomcamp-homework/blob/main/06-%20Decision%20Trees%20and%20Ensemble%20Learning/homework_6.ipynb) |
 | 07 | Midterm Project | [Project](https://github.com/AhmadrezaChegeni/llm-inference-performance-mlzoomcamp) |
 | 08 | [Neural Networks and Deep Learning](https://github.com/DataTalksClub/machine-learning-zoomcamp/tree/main/08-deep-learning) | [Homework 8](https://github.com/AhmadrezaChegeni/machine-learning-zoomcamp-homework/blob/main/08-neural-networks-and-deep-learning/homework_8.ipynb) |
-| 09 | [Serverless Deep Learning](https://github.com/DataTalksClub/machine-learning-zoomcamp/tree/main/09-serverless) | 
+| 09 | [Serverless Deep Learning](https://github.com/DataTalksClub/machine-learning-zoomcamp/tree/main/09-serverless) | [Homework 9](https://github.com/AhmadrezaChegeni/machine-learning-zoomcamp-homework/tree/main/09-serverless-deep-learning)
 | 10 | [Kubernetes and TensorFlow Serving](https://github.com/DataTalksClub/machine-learning-zoomcamp/tree/main/10-kubernetes) |
 
 ## Repository Structure
