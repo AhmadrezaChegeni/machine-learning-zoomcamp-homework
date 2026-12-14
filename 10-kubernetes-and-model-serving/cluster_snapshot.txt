@@ -1,0 +1,12 @@
+]633;E;echo "=== CONTEXT ===";6a9b51f9-db8d-42bc-b78c-29a744e6595b]633;C=== CONTEXT ===
+kind-mlzoomcamp-2026
+=== NODES ===
+NAME                            STATUS   ROLES           AGE   VERSION
+mlzoomcamp-2026-control-plane   Ready    control-plane   18m   v1.37.0
+=== PODS & SERVICES ===
+NAME                                  READY   STATUS    RESTARTS   AGE
+pod/zoomcamp-model-6d647fcf8f-4tpmk   1/1     Running   0          12m
+
+NAME                     TYPE        CLUSTER-IP     EXTERNAL-IP   PORT(S)    AGE
+service/kubernetes       ClusterIP   10.96.0.1      <none>        443/TCP    18m
+service/zoomcamp-model   ClusterIP   10.96.70.143   <none>        9696/TCP   12m
